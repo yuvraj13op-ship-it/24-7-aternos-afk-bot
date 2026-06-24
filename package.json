@@ -1,0 +1,12 @@
+{
+  "name": "24-7-aternos-afk-bot",
+  "version": "1.0.0",
+  "description": "AFK bot for Aternos Minecraft server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.23.0"
+  }
+}
