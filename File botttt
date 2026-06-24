@@ -1,0 +1,20 @@
+{ "serverHost":"Pixel-K9bt.aternos.me",
+  "serverPort": 11619,
+  "botUsername": "MyAFKBot",
+  "botPassword": "678767876"
+  "antiAfk": true,
+  "autoReconnect": true}
+const mineflayer = require('mineflayer');
+const bot = mineflayer.createBot({
+  host: 'Pixel-K9bt.aternos.me',
+  port: 11619,
+  username: 'MyAFKBot',
+});
+bot.on('spawn', () => {
+  console.log('Bot has joined the server!');
+  setInterval(() => {
+    // Randomly move or look around to prevent AFK kicks
+    bot.setControlState('jump', true);
+    setTimeout(() => bot.setControlState('jump', false), 500);
+  }, 30000); // Triggers every 30 seconds
+});
